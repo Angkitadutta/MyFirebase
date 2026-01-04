@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674565361478",
+    "project_id": "my-firebase-authenticati-f3c23",
+    "storage_bucket": "my-firebase-authenticati-f3c23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674565361478:android:5dae2d1917f600386f1f47",
+        "android_client_info": {
+          "package_name": "com.example.myfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9Lhu_-gd1yZO8i1N6aBqjlyK9PFMI6XE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
